@@ -22,6 +22,7 @@ function ArticleContactForm({ data }) {
     const [email, setEmail] = useState('')
     const [subject, setSubject] = useState('')
     const [message, setMessage] = useState('')
+    const [website, setWebsite] = useState('')
     const [didSubmitMessage, setDidSubmitMessage] = useState(false)
 
     const parsedData = parser.parseArticleData(data)
@@ -38,6 +39,8 @@ function ArticleContactForm({ data }) {
         setName('')
         setEmail('')
         setSubject('')
+        setMessage('')
+        setWebsite('')
     }
 
     const _onSubmitButton = (e) => {
@@ -59,7 +62,7 @@ function ArticleContactForm({ data }) {
 
         window.scrollTo({top: 260, behavior: 'instant'})
 
-        const success = await emails.sendContactEmail(name, email, subject, message)
+        const success = await emails.sendContactEmail(name, email, subject, message, website)
         if(success) {
             _onSubmitSuccess()
         }
@@ -93,6 +96,8 @@ function ArticleContactForm({ data }) {
                                    valueSetter={setName}
                                    faIcon={`fa-solid fa-signature`}
                                    placeholder={getString('name')}
+                                   maxLength={100}
+                                   autoComplete={`name`}
                                    required={true}/>
 
                         <FormInput id={`email`}
@@ -101,6 +106,8 @@ function ArticleContactForm({ data }) {
                                    valueSetter={setEmail}
                                    faIcon={`fa-solid fa-envelope`}
                                    placeholder={getString('email')}
+                                   maxLength={254}
+                                   autoComplete={`email`}
                                    required={true}/>
 
                         <FormInput id={`subject`}
@@ -109,6 +116,7 @@ function ArticleContactForm({ data }) {
                                    valueSetter={setSubject}
                                    faIcon={`fa-solid fa-pen-to-square`}
                                    placeholder={getString('subject')}
+                                   maxLength={150}
                                    required={true}/>
                     </Col>
 
@@ -117,8 +125,19 @@ function ArticleContactForm({ data }) {
                                         value={message}
                                         valueSetter={setMessage}
                                         placeholder={getString('message')}
+                                        maxLength={5000}
                                         required={true}/>
                     </Col>
+
+                    {/* Hidden from people; bots that fill it in are ignored by the Worker. */}
+                    <input type={`text`}
+                           name={`website`}
+                           value={website}
+                           onChange={(e) => setWebsite(e.target.value)}
+                           tabIndex={-1}
+                           autoComplete={`off`}
+                           aria-hidden={true}
+                           style={{position: 'absolute', left: '-10000px', width: '1px', height: '1px', opacity: 0}}/>
                 </Form>
             )}
 

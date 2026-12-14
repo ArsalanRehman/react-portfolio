@@ -28,23 +28,36 @@
     },
     "articles": [
       {
+        "id": "contact_form",
+        "component": "ArticleContactForm",
+        "config": {},
+        "locales": {
+          "en": { "title": "Send me a **message**" },
+          "es": { "title": "Envíame un **mensaje**" },
+          "fr": { "title": "Envoyez-moi un **message**" },
+          "ko": { "title": "**메시지를** 보내주세요" },
+          "tr": { "title": "Bana **mesaj** gönderin" }
+        },
+        "items": null
+      },
+      {
         "id": "contact_list",
         "component": "ArticleGrid",
         "config": {
           "format": "grid"
         },
         "locales": {
-          "en": { "title": "Where to **reach me**" },
-          "es": { "title": "Dónde **encontrarme**" },
-          "fr": { "title": "Où me **joindre**" },
-          "ko": { "title": "**연락** 방법" },
-          "tr": { "title": "**İletişim** bilgilerim" }
+          "en": { "title": "Or **reach me** directly" },
+          "es": { "title": "O **escríbeme** directamente" },
+          "fr": { "title": "Ou **contactez-moi** directement" },
+          "ko": { "title": "또는 **직접** 연락하기" },
+          "tr": { "title": "Ya da **doğrudan** ulaşın" }
         },
         "items": [
           {
-            "value": "arsalanrahman008@gmail.com",
+            "value": "arslanrahmandev@gmail.com",
             "links": [
-              { "href": "mailto:arsalanrahman008@gmail.com" }
+              { "href": "mailto:arslanrahmandev@gmail.com" }
             ],
             "icon": {
               "img": null,

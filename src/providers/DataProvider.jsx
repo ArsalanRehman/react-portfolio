@@ -35,8 +35,8 @@ export const DataProvider = ({children}) => {
             _validate()
         }
 
-        if(jsonData.settings['emailjs']) {
-            emails.init(jsonData.settings['emailjs'])
+        if(jsonData.settings['contactForm']) {
+            emails.init(jsonData.settings['contactForm'])
         }
     }, [jsonData])
 

@@ -1,7 +1,7 @@
 import React from 'react'
 import {InputGroup} from "react-bootstrap"
 
-function FormTextArea({id, placeholder, value, valueSetter, required}) {
+function FormTextArea({id, placeholder, value, valueSetter, required, maxLength}) {
     const parsedPlaceholder = placeholder + (required ? '*' : '')
 
     const _onChange = (e) => {
@@ -15,7 +15,8 @@ function FormTextArea({id, placeholder, value, valueSetter, required}) {
                       onChange={_onChange}
                       value={value}
                       placeholder={parsedPlaceholder}
-                      required={required}/>
+                      required={required}
+                      maxLength={maxLength}/>
         </InputGroup>
     )
 }

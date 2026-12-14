@@ -3,7 +3,7 @@ import { InputGroup } from 'react-bootstrap';
 import InputGroupText from 'react-bootstrap/InputGroupText';
 import FaIcon from '/src/components/generic/FaIcon.jsx';
 
-function FormInput({ id, type, value, valueSetter, faIcon, placeholder, required }) {
+function FormInput({ id, type, value, valueSetter, faIcon, placeholder, required, maxLength, autoComplete }) {
     const parsedPlaceholder = placeholder + (required ? '*' : '')
     const [isFocused, setIsFocused] = useState(false)
 
@@ -32,6 +32,8 @@ function FormInput({ id, type, value, valueSetter, faIcon, placeholder, required
                 value={value}
                 placeholder={parsedPlaceholder}
                 required={required}
+                maxLength={maxLength}
+                autoComplete={autoComplete}
                 onChange={_onChange}
                 onFocus={handleFocus}
                 onBlur={handleBlur}

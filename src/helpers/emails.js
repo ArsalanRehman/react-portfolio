@@ -1,5 +1,3 @@
-import emailjs from "@emailjs/browser";
-
 const _status = {
     didInit: false,
     config: null
@@ -7,12 +5,11 @@ const _status = {
 
 export const useEmails = () => {
     /**
-     * @param {Object} config
+     * @param {{endpoint: string}} config
      */
     const init = (config) => {
-        emailjs.init(config.publicKey)
         _status.config = config
-        _status.didInit = true
+        _status.didInit = Boolean(config && config.endpoint)
     }
 
     /**
@@ -23,30 +20,31 @@ export const useEmails = () => {
     }
 
     /**
+     * Sends the contact form to the site's own Worker (worker/index.js), which e-mails it.
      * @param {string} fromName
      * @param {string} fromEmail
      * @param {string} customSubject
-     * @param {string }message
-     * @return {Promise<boolean>|Boolean}
+     * @param {string} message
+     * @param {string} website hidden field, empty for people
+     * @return {Promise<boolean>}
      */
-    const sendContactEmail = async (fromName, fromEmail, customSubject, message) => {
+    const sendContactEmail = async (fromName, fromEmail, customSubject, message, website) => {
         if(!isInitialized())
-            return
-
-        const params = {
-            from_name: fromName,
-            from_email: fromEmail,
-            custom_subject: customSubject,
-            message: message
-        }
+            return false
 
         try {
-            const response = await emailjs.send(
-                _status.config['serviceId'],
-                _status.config['templateId'],
-                params
-            )
-            return true
+            const response = await fetch(_status.config.endpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    name: fromName,
+                    email: fromEmail,
+                    subject: customSubject,
+                    message: message,
+                    website: website || ''
+                })
+            })
+            return response.ok
         } catch (error) {
             return false
         }

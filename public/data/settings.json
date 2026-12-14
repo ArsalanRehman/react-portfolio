@@ -36,6 +36,10 @@
     }
   },
 
+  "contactForm": {
+    "endpoint": "/api/contact"
+  },
+
   "supportedThemes": [
     {
       "id": "dark",
