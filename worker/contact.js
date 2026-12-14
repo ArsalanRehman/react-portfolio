@@ -72,6 +72,44 @@ export const buildEmail = (data, addresses) => ({
         data.message,
         '',
         '-- ',
-        'Sent from the contact form on arsalanrehman.online. Reply to this e-mail to answer the sender.'
+        'Sent from the contact form on arsalanrehman.online. The sender confirmed this e-mail address with a code.',
+        'Reply to this e-mail to answer them.'
     ].join('\n')
 })
+
+const CODE_TEXT = {
+    en: {
+        subject: (code) => `Your confirmation code: ${code}`,
+        text: (code) => [
+            `Your confirmation code is: ${code}`,
+            '',
+            'Enter it on arsalanrehman.online within 15 minutes to send your message to Arsalan Rehman.',
+            '',
+            'If you did not use the contact form, ignore this e-mail. Nothing will be sent.'
+        ].join('\n')
+    },
+    tr: {
+        subject: (code) => `Onay kodunuz: ${code}`,
+        text: (code) => [
+            `Onay kodunuz: ${code}`,
+            '',
+            'Mesajınızı Arsalan Rehman’a göndermek için bu kodu 15 dakika içinde arsalanrehman.online sayfasına girin.',
+            '',
+            'İletişim formunu siz kullanmadıysanız bu e-postayı dikkate almayın. Hiçbir şey gönderilmeyecek.'
+        ].join('\n')
+    }
+}
+
+/**
+ * The code e-mail goes to an address typed by a stranger, so it carries no text from the form:
+ * nobody can use it to send their own words to someone else.
+ */
+export const buildCodeEmail = (to, code, lang, from) => {
+    const copy = CODE_TEXT[lang] || CODE_TEXT.en
+    return {
+        from: { email: from, name: 'Arsalan Rehman' },
+        to,
+        subject: copy.subject(code),
+        text: copy.text(code)
+    }
+}

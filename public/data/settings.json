@@ -37,7 +37,8 @@
   },
 
   "contactForm": {
-    "endpoint": "/api/contact"
+    "endpoint": "/api/contact",
+    "turnstileSiteKey": ""
   },
 
   "supportedThemes": [
