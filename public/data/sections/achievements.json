@@ -23,6 +23,12 @@
         "title_menu": "경력 성과",
         "title_long_prefix": "다음은",
         "title_long": "**경력 성과**입니다"
+      },
+      "tr": {
+        "title": "Ödüller",
+        "title_menu": "Başarılar",
+        "title_long_prefix": "Bir bakışta",
+        "title_long": "Kariyer **Başarılarım**"
       }
     },
     "articles": [
@@ -31,10 +37,11 @@
         "component": "ArticleCards",
         "config": {},
         "locales": {
-          "en": { "title": "Certifications" },
-          "es": { "title": "Certificaciones" },
-          "fr": { "title": "Certifications" },
-          "ko": { "title": "인증서" }
+          "en": { "title": "Courses & Training" },
+          "es": { "title": "Cursos y formación" },
+          "fr": { "title": "Cours et formations" },
+          "ko": { "title": "교육 및 과정" },
+          "tr": { "title": "Kurslar ve Eğitimler" }
         },
         "items": [
           {
@@ -52,7 +59,8 @@
               },
               "es": { "text": "Cyber Operations Monitoring Specialist Training" },
               "fr": { "text": "Cyber Operations Monitoring Specialist Training" },
-              "ko": { "text": "Cyber Operations Monitoring Specialist Training" }
+              "ko": { "text": "Cyber Operations Monitoring Specialist Training" },
+              "tr": { "title": "**HAVELSAN**", "text": "Siber Operasyonlar İzleme Uzmanı Eğitimi" }
             }
           },
           {
@@ -70,7 +78,8 @@
               },
               "es": { "text": "Web Penetration and Ethical Hacking Course" },
               "fr": { "text": "Web Penetration and Ethical Hacking Course" },
-              "ko": { "text": "Web Penetration and Ethical Hacking Course" }
+              "ko": { "text": "Web Penetration and Ethical Hacking Course" },
+              "tr": { "title": "**Prisma CSI**", "text": "Web Sızma Testi ve Etik Hacker Kursu" }
             }
           },
           {
@@ -88,7 +97,8 @@
               },
               "es": { "text": "Network Penetration Testing" },
               "fr": { "text": "Network Penetration Testing" },
-              "ko": { "text": "Network Penetration Testing" }
+              "ko": { "text": "Network Penetration Testing" },
+              "tr": { "title": "**zSecurity**", "text": "Ağ Sızma Testi" }
             }
           },
           {
@@ -106,7 +116,8 @@
               },
               "es": { "text": "CompTIA Security+ SY0-601 Course" },
               "fr": { "text": "CompTIA Security+ SY0-601 Course" },
-              "ko": { "text": "CompTIA Security+ SY0-601 Course" }
+              "ko": { "text": "CompTIA Security+ SY0-601 Course" },
+              "tr": { "title": "**Dion Training**", "text": "CompTIA Security+ SY0-601 Kursu" }
             }
           },
           {
@@ -124,7 +135,8 @@
               },
               "es": { "text": "Web Penetration Testing" },
               "fr": { "text": "Web Penetration Testing" },
-              "ko": { "text": "Web Penetration Testing" }
+              "ko": { "text": "Web Penetration Testing" },
+              "tr": { "title": "**zSecurity**", "text": "Web Sızma Testi" }
             }
           },
           {
@@ -142,7 +154,8 @@
               },
               "es": { "text": "Node.js, Express, and MongoDB" },
               "fr": { "text": "Node.js, Express, and MongoDB" },
-              "ko": { "text": "Node.js, Express, and MongoDB" }
+              "ko": { "text": "Node.js, Express, and MongoDB" },
+              "tr": { "title": "**Jonas Schmedtmann (Udemy)**", "text": "Node.js, Express ve MongoDB" }
             }
           },
           {
@@ -160,7 +173,8 @@
               },
               "es": { "text": "Docker and Kubernetes" },
               "fr": { "text": "Docker and Kubernetes" },
-              "ko": { "text": "Docker and Kubernetes" }
+              "ko": { "text": "Docker and Kubernetes" },
+              "tr": { "title": "**Maximilian Schwarzmüller**", "text": "Docker ve Kubernetes" }
             }
           },
           {
@@ -178,7 +192,8 @@
               },
               "es": { "text": "The Ultimate React Course 2024" },
               "fr": { "text": "The Ultimate React Course 2024" },
-              "ko": { "text": "The Ultimate React Course 2024" }
+              "ko": { "text": "The Ultimate React Course 2024" },
+              "tr": { "title": "**Jonas Schmedtmann**", "text": "The Ultimate React Course 2024" }
             }
           }
         ]
@@ -191,7 +206,8 @@
           "en": { "title": "Awards" },
           "es": { "title": "Premios" },
           "fr": { "title": "Récompenses" },
-          "ko": { "title": "수상 내역" }
+          "ko": { "title": "수상 내역" },
+          "tr": { "title": "Ödüller" }
         },
         "items": [
           {
@@ -211,6 +227,11 @@
               },
               "ko": {
                 "text": "Awarded UDEF scholarship throughout my bachelor’s studies (2017–2022)."
+              },
+              "tr": {
+                "title": "**UDEF Bursu**",
+                "info": "Harran Üniversitesi",
+                "text": "Lisans eğitimim boyunca (2017–2022) UDEF bursu aldım."
               }
             }
           },
@@ -231,6 +252,11 @@
               },
               "ko": {
                 "text": "Recognized for top project in the university’s web development competition."
+              },
+              "tr": {
+                "title": "**En İyi Proje Ödülü** – Hasan Kalyoncu Üniversitesi Web Geliştirme Yarışması",
+                "info": "HKÜ Web Geliştirme Yarışması",
+                "text": "Üniversitenin web geliştirme yarışmasında en iyi proje seçildi."
               }
             }
           }

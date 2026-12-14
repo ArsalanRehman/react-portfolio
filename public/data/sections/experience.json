@@ -19,6 +19,11 @@
       "title": "경험",
       "title_long_prefix": "이것은 내",
       "title_long": "**직업적** 경험"
+    },
+    "tr": {
+      "title": "Deneyim",
+      "title_long_prefix": "Kısaca",
+      "title_long": "**İş** Deneyimim"
     }
   },
   "articles": [
@@ -30,7 +35,8 @@
         "en": { "title": "Work Experience" },
         "es": { "title": "Experiencia Laboral" },
         "fr": { "title": "Expérience Professionnelle" },
-        "ko": { "title": "직업 경험" }
+        "ko": { "title": "직업 경험" },
+        "tr": { "title": "İş Deneyimi" }
       },
       "items": [
         {
@@ -40,8 +46,51 @@
             "faColors": { "bg": null, "fill": null }
           },
           "dates": {
-            "start": "10/01/2022",
+            "start": "01/01/2026",
             "end": "now"
+          },
+          "locales": {
+            "en": {
+              "title": "**Tech** Lead",
+              "info": "Epik Robotik",
+              "text": "Lead a team of four engineers building the software platform for the company’s robot line: two autonomous mobile robots (AMRs) and an autonomous forklift sold to manufacturing companies. Own technical decisions across the stack, including system architecture, technology selection and engineering standards. Run code reviews and take part in hiring.",
+              "tags": ["Team Leadership", "System Architecture", "Code Review"]
+            },
+            "es": {
+              "title": "**Tech** Lead",
+              "info": "Epik Robotik",
+              "text": "Lead a team of four engineers building the software platform for the company’s robot line: two autonomous mobile robots (AMRs) and an autonomous forklift sold to manufacturing companies. Own technical decisions across the stack, including system architecture, technology selection and engineering standards. Run code reviews and take part in hiring.",
+              "tags": null
+            },
+            "fr": {
+              "title": "**Tech** Lead",
+              "info": "Epik Robotik",
+              "text": "Lead a team of four engineers building the software platform for the company’s robot line: two autonomous mobile robots (AMRs) and an autonomous forklift sold to manufacturing companies. Own technical decisions across the stack, including system architecture, technology selection and engineering standards. Run code reviews and take part in hiring.",
+              "tags": null
+            },
+            "ko": {
+              "title": "**Tech** Lead",
+              "info": "Epik Robotik",
+              "text": "Lead a team of four engineers building the software platform for the company’s robot line: two autonomous mobile robots (AMRs) and an autonomous forklift sold to manufacturing companies. Own technical decisions across the stack, including system architecture, technology selection and engineering standards. Run code reviews and take part in hiring.",
+              "tags": null
+            },
+            "tr": {
+              "title": "**Teknik** Lider",
+              "info": "Epik Robotik",
+              "text": "Şirketin robot serisi için yazılım platformunu geliştiren dört kişilik mühendis ekibini yönetiyorum: üretim şirketlerine satılan iki otonom mobil robot (AMR) ve bir otonom forklift. Sistem mimarisi, teknoloji seçimi ve mühendislik standartları dahil tüm katmanlardaki teknik kararlardan sorumluyum. Kod incelemelerini yürütüyor, işe alım süreçlerinde yer alıyorum.",
+              "tags": ["Ekip Liderliği", "Sistem Mimarisi", "Kod İnceleme"]
+            }
+          }
+        },
+        {
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-briefcase",
+            "faColors": { "bg": null, "fill": null }
+          },
+          "dates": {
+            "start": "10/01/2022",
+            "end": "12/01/2025"
           },
           "locales": {
             "en": {
@@ -73,6 +122,12 @@
               "info": "Epik Robotik",
               "text": "Developed a cutting-edge RESTful API using Node.js and rclnodejs for ROS2 and rosnodejs for ROS1, enabling seamless integration with robotic systems. Optimized network architecture for efficient data flow and system responsiveness; contributed to frontend by building a React application communicating with the API; containerized applications with Docker and orchestrated with Kubernetes; implemented CI/CD pipelines with GitHub Actions.",
               "tags": null
+            },
+            "tr": {
+              "title": "**Full-Stack** Geliştirici",
+              "info": "Epik Robotik",
+              "text": "Node.js ile, ROS2 için rclnodejs ve ROS1 için rosnodejs kullanarak robot sistemleriyle sorunsuz çalışan bir RESTful API geliştirdim. Verimli veri akışı ve hızlı yanıt için ağ mimarisini optimize ettim; API ile haberleşen bir React uygulaması geliştirerek frontend’e katkı sağladım; uygulamaları Docker ile konteynerleştirip Kubernetes ile yönettim; GitHub Actions ile CI/CD hatları kurdum.",
+              "tags": ["Node.js", "React", "Docker", "Kubernetes", "GitHub Actions"]
             }
           }
         },
@@ -110,6 +165,12 @@
               "info": "Epik Robotik",
               "text": "Designed and developed a secure RESTful API using Node.js with robust authentication and authorization mechanisms. Collaborated with the development team to integrate the API into existing systems, improving overall functionality and user experience. Introduced containerization with Docker and set up CI/CD pipelines with GitHub Actions.",
               "tags": null
+            },
+            "tr": {
+              "title": "**Backend** Geliştirici Stajyeri",
+              "info": "Epik Robotik",
+              "text": "Node.js ile güçlü kimlik doğrulama ve yetkilendirme mekanizmalarına sahip güvenli bir RESTful API tasarlayıp geliştirdim. API’nin mevcut sistemlere entegrasyonunda geliştirme ekibiyle birlikte çalışarak işlevselliği ve kullanıcı deneyimini iyileştirdim. Docker ile konteynerleştirmeyi başlattım ve GitHub Actions ile CI/CD hatları kurdum.",
+              "tags": ["Node.js", "Docker", "GitHub Actions"]
             }
           }
         },
@@ -147,6 +208,12 @@
               "info": "Humanitarian Relief Foundation",
               "text": "Designed and developed a robust RESTful API using Node.js and MongoDB. Implemented a GraphQL API to enable flexible and efficient data querying, enhancing integration between front-end and back-end systems. Facilitated efficient storage and management of daily and monthly staff logs and reports.",
               "tags": null
+            },
+            "tr": {
+              "title": "**Backend** Geliştirici",
+              "info": "İnsani Yardım Vakfı",
+              "text": "Node.js ve MongoDB ile sağlam bir RESTful API tasarlayıp geliştirdim. Esnek ve verimli veri sorgulama için bir GraphQL API kurarak frontend ile backend arasındaki entegrasyonu güçlendirdim. Personelin günlük ve aylık kayıtlarının ve raporlarının düzenli saklanmasını ve yönetilmesini sağladım.",
+              "tags": ["Node.js", "MongoDB", "GraphQL"]
             }
           }
         },
@@ -184,6 +251,12 @@
               "info": "Sanliurfa Teknokent",
               "text": "Mentored 20 students in robot design, organizing field trips and guest lectures. Fostered a cohesive learning environment through personalized guidance and multimedia tools.",
               "tags": null
+            },
+            "tr": {
+              "title": "**Robotik** Mühendisi Stajyeri",
+              "info": "Şanlıurfa Teknokent",
+              "text": "20 öğrenciye robot tasarımında mentorluk yaptım; teknik geziler ve konuk konuşmacı oturumları düzenledim. Kişiye özel rehberlik ve multimedya araçlarıyla uyumlu bir öğrenme ortamı oluşturdum.",
+              "tags": ["Mentorluk", "Robot Tasarımı", "Eğitim"]
             }
           }
         }

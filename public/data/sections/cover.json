@@ -23,6 +23,12 @@
       "title_menu": "소개",
       "title_long_prefix": "안녕하세요...",
       "title_long": "저는 **Arsalan Rehman** 입니다!"
+    },
+    "tr": {
+      "title": "Hoş geldiniz!",
+      "title_menu": "Hakkımda",
+      "title_long_prefix": "Merhaba...",
+      "title_long": "Ben **Arsalan Rehman!**"
     }
   },
   "articles": [
@@ -37,11 +43,12 @@
         "en": {},
         "es": {},
         "fr": {},
-        "ko": {}
+        "ko": {},
+        "tr": {}
       },
       "items": [
         {
-          "value": "Turkey",
+          "value": "Türkiye",
           "links": [{ "href": null }],
           "icon": {
             "img": null,
@@ -52,22 +59,8 @@
             "en": { "title": "Country" },
             "es": { "title": "País" },
             "fr": { "title": "Pays" },
-            "ko": { "title": "국가" }
-          }
-        },
-        {
-          "value": "+90 XXX XXX XX XX",
-          "links": [{ "href": "tel:+90XXXXXXXX" }],
-          "icon": {
-            "img": null,
-            "fa": "fa-solid fa-phone",
-            "faColors": { "bg": null, "fill": null }
-          },
-          "locales": {
-            "en": { "title": "Phone" },
-            "es": { "title": "Teléfono" },
-            "fr": { "title": "Téléphone" },
-            "ko": { "title": "전화" }
+            "ko": { "title": "국가" },
+            "tr": { "title": "Ülke" }
           }
         },
         {
@@ -82,7 +75,8 @@
             "en": { "title": "E-mail" },
             "es": { "title": "Correo electrónico" },
             "fr": { "title": "E-mail" },
-            "ko": { "title": "이메일" }
+            "ko": { "title": "이메일" },
+            "tr": { "title": "E-posta" }
           }
         },
         {
@@ -99,7 +93,8 @@
             "en": { "title": "LinkedIn" },
             "es": { "title": "LinkedIn" },
             "fr": { "title": "LinkedIn" },
-            "ko": { "title": "링크드인" }
+            "ko": { "title": "링크드인" },
+            "tr": { "title": "LinkedIn" }
           }
         },
         {
@@ -114,7 +109,8 @@
             "en": { "title": "GitHub" },
             "es": { "title": "GitHub" },
             "fr": { "title": "GitHub" },
-            "ko": { "title": "깃허브" }
+            "ko": { "title": "깃허브" },
+            "tr": { "title": "GitHub" }
           }
         }
       ]
@@ -127,7 +123,8 @@
         "en": { "title": "**A little bit** about me…" },
         "es": { "title": "**Un poco** sobre mí…" },
         "fr": { "title": "**Un peu** à propos de moi…" },
-        "ko": { "title": "저에 **대해 조금**…" }
+        "ko": { "title": "저에 **대해 조금**…" },
+        "tr": { "title": "**Kısaca** hakkımda…" }
       },
       "items": [
         {
@@ -138,137 +135,19 @@
           },
           "locales": {
             "en": {
-              "text": "<p>I’m a **full-stack developer** with **4 years of experience** building secure, efficient applications using Node.js, React, Docker, and Kubernetes.</p><p>Currently, I’m a part-time cybersecurity student specializing in **penetration testing**, with hands-on expertise in Metasploit and Nmap. I’m passionate about identifying vulnerabilities and strengthening system defenses.</p>"
+              "text": "<p>I’m a **tech lead and computer engineer** with **4 years of experience** in Node.js and 2 years in React. I currently lead a team of four engineers building the management software for autonomous mobile robots.</p><p>I build REST APIs, full-stack web applications and **custom business tools** that connect to a company’s existing ERP and databases, deployed with Docker and CI/CD. I’m also trained in **cybersecurity**, which shapes how I design backends.</p>"
             },
             "es": {
-              "text": "<p>I’m a **full-stack developer** with **4 years of experience** building secure, efficient applications using Node.js, React, Docker, and Kubernetes.</p><p>Currently, I’m a part-time cybersecurity student specializing in **penetration testing**, with hands-on expertise in Metasploit and Nmap. I’m passionate about identifying vulnerabilities and strengthening system defenses.</p>"
+              "text": "<p>I’m a **tech lead and computer engineer** with **4 years of experience** in Node.js and 2 years in React. I currently lead a team of four engineers building the management software for autonomous mobile robots.</p><p>I build REST APIs, full-stack web applications and **custom business tools** that connect to a company’s existing ERP and databases, deployed with Docker and CI/CD. I’m also trained in **cybersecurity**, which shapes how I design backends.</p>"
             },
             "fr": {
-              "text": "<p>I’m a **full-stack developer** with **4 years of experience** building secure, efficient applications using Node.js, React, Docker, and Kubernetes.</p><p>Currently, I’m a part-time cybersecurity student specializing in **penetration testing**, with hands-on expertise in Metasploit and Nmap. I’m passionate about identifying vulnerabilities and strengthening system defenses.</p>"
+              "text": "<p>I’m a **tech lead and computer engineer** with **4 years of experience** in Node.js and 2 years in React. I currently lead a team of four engineers building the management software for autonomous mobile robots.</p><p>I build REST APIs, full-stack web applications and **custom business tools** that connect to a company’s existing ERP and databases, deployed with Docker and CI/CD. I’m also trained in **cybersecurity**, which shapes how I design backends.</p>"
             },
             "ko": {
-              "text": "<p>I’m a **full-stack developer** with **4 years of experience** building secure, efficient applications using Node.js, React, Docker, and Kubernetes.</p><p>Currently, I’m a part-time cybersecurity student specializing in **penetration testing**, with hands-on expertise in Metasploit and Nmap. I’m passionate about identifying vulnerabilities and strengthening system defenses.</p>"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "testimonials",
-      "component": "ArticleTestimonials",
-      "config": {},
-      "locales": {
-        "en": { "title": "Client **testimonials**" },
-        "es": { "title": "Testimonios de **clientes**" },
-        "fr": { "title": "Témoignages de **clients**" },
-        "ko": { "title": "**고객** 추천사" }
-      },
-      "items": [
-        {
-          "value": "Anita Bath",
-          "links": [{ "href": "https://linkedin.com" }],
-          "icon": {
-            "img": "images/pictures/person-1.png",
-            "fa": "fa-solid fa-user",
-            "faColors": null
-          },
-          "locales": {
-            "en": {
-              "info": "CEO at <b>SalesForce</b>",
-              "text": "Working with Arsalan was a transformative experience. His programming skills and dedication not only improved our project but also inspired the entire team."
+              "text": "<p>I’m a **tech lead and computer engineer** with **4 years of experience** in Node.js and 2 years in React. I currently lead a team of four engineers building the management software for autonomous mobile robots.</p><p>I build REST APIs, full-stack web applications and **custom business tools** that connect to a company’s existing ERP and databases, deployed with Docker and CI/CD. I’m also trained in **cybersecurity**, which shapes how I design backends.</p>"
             },
-            "es": {
-              "info": "CEO en <b>SalesForce</b>",
-              "text": "Working with Arsalan was a transformative experience. His programming skills and dedication not only improved our project but also inspired the entire team."
-            },
-            "fr": {
-              "info": "PDG de <b>SalesForce</b>",
-              "text": "Working with Arsalan was a transformative experience. His programming skills and dedication not only improved our project but also inspired the entire team."
-            },
-            "ko": {
-              "info": "세일즈포스 CEO",
-              "text": "Working with Arsalan was a transformative experience. His programming skills and dedication not only improved our project but also inspired the entire team."
-            }
-          }
-        },
-        {
-          "value": "Lou Natic",
-          "links": [{ "href": "https://github.com" }],
-          "icon": {
-            "img": "images/pictures/person-3.png",
-            "fa": null,
-            "faColors": { "bg": null, "fill": null }
-          },
-          "locales": {
-            "en": {
-              "info": "Lead Developer at <b>GitHub</b>",
-              "text": "Having Arsalan on our team was an invaluable asset. His deep programming insights and mentorship not only elevated our projects but also empowered us to tackle every challenge with confidence and creativity."
-            },
-            "es": {
-              "info": "Desarrollador Principal en <b>GitHub</b>",
-              "text": "Having Arsalan on our team was an invaluable asset. His deep programming insights and mentorship not only elevated our projects but also empowered us to tackle every challenge with confidence and creativity."
-            },
-            "fr": {
-              "info": "Développeur Principal chez <b>GitHub</b>",
-              "text": "Having Arsalan on our team was an invaluable asset. His deep programming insights and mentorship not only elevated our projects but also empowered us to tackle every challenge with confidence and creativity."
-            },
-            "ko": {
-              "info": "<b>GitHub</b> 수석 개발자",
-              "text": "Having Arsalan on our team was an invaluable asset. His deep programming insights and mentorship not only elevated our projects but also empowered us to tackle every challenge with confidence and creativity."
-            }
-          }
-        },
-        {
-          "value": "Paige Turner",
-          "links": [{ "href": null }],
-          "icon": {
-            "img": "images/pictures/person-2.png",
-            "fa": null,
-            "faColors": { "bg": null, "fill": null }
-          },
-          "locales": {
-            "en": {
-              "info": "Managing Director at <b>Dingga</b>",
-              "text": "Collaborating with Arsalan was a game changer for our development process. His expertise and problem-solving abilities were invaluable to our success."
-            },
-            "es": {
-              "info": "Directora General en <b>Dingga</b>",
-              "text": "Collaborating with Arsalan was a game changer for our development process. His expertise and problem-solving abilities were invaluable to our success."
-            },
-            "fr": {
-              "info": "Directrice Générale chez <b>Dingga</b>",
-              "text": "Collaborating with Arsalan was a game changer for our development process. His expertise and problem-solving abilities were invaluable to our success."
-            },
-            "ko": {
-              "info": "딩가 전무이사",
-              "text": "Collaborating with Arsalan was a game changer for our development process. His expertise and problem-solving abilities were invaluable to our success."
-            }
-          }
-        },
-        {
-          "value": "Chris P. Bacon",
-          "links": [{ "href": "https://dribbble.com" }],
-          "icon": {
-            "img": "images/pictures/person-4.png",
-            "fa": null,
-            "faColors": { "bg": null, "fill": null }
-          },
-          "locales": {
-            "en": {
-              "info": "Creative Director at <b>Dribbble</b>",
-              "text": "Arsalan’s attention to detail and his innovative thinking brought a fresh perspective to our design process. He truly elevated our team's work and helped us deliver results beyond expectations."
-            },
-            "es": {
-              "info": "Directora Creativa en <b>Dribbble</b>",
-              "text": "Arsalan’s attention to detail and his innovative thinking brought a fresh perspective to our design process. He truly elevated our team's work and helped us deliver results beyond expectations."
-            },
-            "fr": {
-              "info": "Directrice Créative chez <b>Dribbble</b>",
-              "text": "Arsalan’s attention to detail and his innovative thinking brought a fresh perspective to our design process. He truly elevated our team's work and helped us deliver results beyond expectations."
-            },
-            "ko": {
-              "info": "<b>Dribbble</b> 크리에이티브 디렉터",
-              "text": "Arsalan’s attention to detail and his innovative thinking brought a fresh perspective to our design process. He truly elevated our team's work and helped us deliver results beyond expectations."
+            "tr": {
+              "text": "<p>**Teknik lider ve bilgisayar mühendisiyim.** Node.js’te **4 yıl**, React’te 2 yıl deneyimim var. Şu anda otonom mobil robotların yönetim yazılımını geliştiren dört kişilik bir mühendis ekibini yönetiyorum.</p><p>REST API’ler, full-stack web uygulamaları ve şirketlerin mevcut ERP’sine ve veritabanlarına bağlanan **özel iş yazılımları** geliştiriyor, bunları Docker ve CI/CD ile yayına alıyorum. **Siber güvenlik** eğitimi de aldım; backend’leri bu bakışla tasarlıyorum.</p>"
             }
           }
         }
@@ -284,7 +163,8 @@
         "en": { "title": "Personal **interests**" },
         "es": { "title": "Intereses **personales**" },
         "fr": { "title": "Intérêts **personnels**" },
-        "ko": { "title": "개인 **관심사**" }
+        "ko": { "title": "개인 **관심사**" },
+        "tr": { "title": "Kişisel **ilgi alanlarım**" }
       },
       "items": [
         {
@@ -310,6 +190,10 @@
             "ko": {
               "title": "클라우드 컴퓨팅",
               "info": "Exploring AWS, Azure, and Google Cloud platforms."
+            },
+            "tr": {
+              "title": "Bulut bilişim",
+              "info": "AWS, Azure ve Google Cloud platformlarını keşfediyorum."
             }
           }
         },
@@ -336,6 +220,10 @@
             "ko": {
               "title": "해킹",
               "info": "Practicing penetration testing and vulnerability assessment."
+            },
+            "tr": {
+              "title": "Etik hacking",
+              "info": "Sızma testi ve zafiyet analizi üzerine pratik yapıyorum."
             }
           }
         },
@@ -362,6 +250,10 @@
             "ko": {
               "title": "탁구",
               "info": "Playing matches and improving my technique."
+            },
+            "tr": {
+              "title": "Masa tenisi",
+              "info": "Maç yapıyor, tekniğimi geliştiriyorum."
             }
           }
         },
@@ -388,6 +280,10 @@
             "ko": {
               "title": "도커",
               "info": "Containerizing applications and exploring orchestration."
+            },
+            "tr": {
+              "title": "Docker",
+              "info": "Uygulamaları konteynerleştiriyor, orkestrasyonu keşfediyorum."
             }
           }
         },
@@ -414,6 +310,10 @@
             "ko": {
               "title": "배드민턴",
               "info": "Enjoying competitive and casual games."
+            },
+            "tr": {
+              "title": "Badminton",
+              "info": "Hem rekabet için hem keyif için oynuyorum."
             }
           }
         },
@@ -440,6 +340,10 @@
             "ko": {
               "title": "외환 및 암호화폐 거래",
               "info": "Learning market analysis and trading strategies."
+            },
+            "tr": {
+              "title": "Forex ve kripto alım-satımı",
+              "info": "Piyasa analizi ve alım-satım stratejileri öğreniyorum."
             }
           }
         }

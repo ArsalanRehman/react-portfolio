@@ -23,6 +23,12 @@
       "title_menu": "포트폴리오",
       "title_long_prefix": "이것은 내",
       "title_long": "**포트폴리오**입니다"
+    },
+    "tr": {
+      "title": "Portfolyo",
+      "title_menu": "Portfolyo",
+      "title_long_prefix": "Göz atın",
+      "title_long": "**Portfolyom**"
     }
   },
   "articles": [
@@ -38,7 +44,8 @@
             "en": { "singular": "App", "plural": "Apps" },
             "es": { "singular": "App", "plural": "Apps" },
             "fr": { "singular": "App", "plural": "Apps" },
-            "ko": { "singular": "앱", "plural": "앱들" }
+            "ko": { "singular": "앱", "plural": "앱들" },
+            "tr": { "singular": "Uygulama", "plural": "Uygulamalar" }
           }
         },
         {
@@ -47,7 +54,8 @@
             "en": { "singular": "Website", "plural": "Websites" },
             "es": { "singular": "Sitio web", "plural": "Sitios web" },
             "fr": { "singular": "Site web", "plural": "Sites web" },
-            "ko": { "singular": "웹사이트", "plural": "웹사이트들" }
+            "ko": { "singular": "웹사이트", "plural": "웹사이트들" },
+            "tr": { "singular": "Web Sitesi", "plural": "Web Siteleri" }
           }
         },
         {
@@ -56,7 +64,8 @@
             "en": { "singular": "Utility", "plural": "Utilities" },
             "es": { "singular": "Utilidad", "plural": "Utilidades" },
             "fr": { "singular": "Utilitaire", "plural": "Utilitaires" },
-            "ko": { "singular": "유틸리티", "plural": "유틸리티들" }
+            "ko": { "singular": "유틸리티", "plural": "유틸리티들" },
+            "tr": { "singular": "Araç", "plural": "Araçlar" }
           }
         }
       ],
@@ -94,6 +103,10 @@
             "ko": {
               "title": "키로거",
               "text": "교육 목적으로만 윤리적 해커가 사용하는 공격 도구입니다."
+            },
+            "tr": {
+              "title": "Keylogger",
+              "text": "Etik hackerların yalnızca eğitim amacıyla kullandığı bir saldırı aracı."
             }
           }
         },
@@ -130,6 +143,10 @@
             "ko": {
               "title": "트레이딩 봇",
               "text": "사용자가 거래를 모니터링할 수 있는 MERN 애플리케이션입니다."
+            },
+            "tr": {
+              "title": "Alım-Satım Botu",
+              "text": "Kullanıcıların işlemlerini takip etmesini sağlayan bir MERN uygulaması."
             }
           }
         },
@@ -153,19 +170,23 @@
           "locales": {
             "en": {
               "title": "Boyarge",
-              "text": "A MERN app that allows Boyar Kimya to manage its resources."
+              "text": "A React and Node.js purchasing app for Boyar Kimya, connected to the company’s ERP and MSSQL database: multi-level purchase request approvals, live chat, a Kanban board and inventory management."
             },
             "es": {
               "title": "Boyarge",
-              "text": "Una aplicación MERN que permite a Boyar Kimya gestionar sus recursos."
+              "text": "Una aplicación de compras en React y Node.js para Boyar Kimya, conectada al ERP y a la base de datos MSSQL de la empresa: aprobaciones de solicitudes de compra en varios niveles, chat en vivo, tablero Kanban y gestión de inventario."
             },
             "fr": {
               "title": "Boyarge",
-              "text": "Une application MERN permettant à Boyar Kimya de gérer ses ressources."
+              "text": "Une application d'achats en React et Node.js pour Boyar Kimya, reliée à l'ERP et à la base de données MSSQL de l'entreprise : validation des demandes d'achat à plusieurs niveaux, chat en direct, tableau Kanban et gestion des stocks."
             },
             "ko": {
               "title": "Boyarge",
-              "text": "Boyar Kimya의 자원을 관리할 수 있는 MERN 애플리케이션입니다."
+              "text": "Boyar Kimya를 위한 React 및 Node.js 기반 구매 관리 앱으로, 회사의 ERP 및 MSSQL 데이터베이스와 연동됩니다. 다단계 구매 요청 승인, 실시간 채팅, 칸반 보드, 재고 관리 기능을 제공합니다."
+            },
+            "tr": {
+              "title": "Boyarge",
+              "text": "Boyar Kimya için, şirketin ERP’sine ve MSSQL veritabanına bağlı React ve Node.js tabanlı satın alma uygulaması: çok kademeli satın alma talebi onayları, canlı sohbet, Kanban panosu ve stok yönetimi."
             }
           }
         },
@@ -202,6 +223,10 @@
             "ko": {
               "title": "filterGuard",
               "text": "부모가 Chrome 확장 프로그램을 사용하여 자녀의 인터넷 활동을 모니터링하고 필터링할 수 있는 MERN 애플리케이션입니다."
+            },
+            "tr": {
+              "title": "filterGuard",
+              "text": "Ebeveynlerin bir Chrome eklentisiyle çocuklarının internet etkinliklerini izleyip filtrelemesini sağlayan bir MERN uygulaması."
             }
           }
         },
@@ -212,12 +237,7 @@
             "fa": "fa-solid fa-robot",
             "faColors": { "bg": null, "fill": null }
           },
-          "links": [
-            {
-              "faIcon": "fa-brands fa-github",
-              "href": "https://github.com/ArsalanRehman/robotics-management-website"
-            }
-          ],
+          "links": [],
           "media": {
             "youtubeVideo": "",
             "screenshots": { "aspectRatio": null, "images": [] }
@@ -238,6 +258,10 @@
             "ko": {
               "title": "로보틱스 관리 웹사이트",
               "text": "AMR 및 AGV를 제어 및 관리하기 위한 MERN 기반 플랫폼으로, 임무 실행, 매핑, 수동 제어, 영역 생성 및 실시간 WebSocket 데이터를 제공합니다."
+            },
+            "tr": {
+              "title": "Robot Yönetim Sitesi",
+              "text": "AMR ve AGV’leri kontrol edip yönetmek için MERN tabanlı bir platform: görev yürütme, haritalama, manuel kontrol, bölge oluşturma ve WebSocket ile canlı veri."
             }
           }
         },
@@ -248,12 +272,7 @@
             "fa": "fa-solid fa-shopping-cart",
             "faColors": { "bg": null, "fill": null }
           },
-          "links": [
-            {
-              "faIcon": "fa-brands fa-github",
-              "href": "https://github.com/ArsalanRehman/HRU-NFT"
-            }
-          ],
+          "links": [],
           "media": {
             "youtubeVideo": "",
             "screenshots": { "aspectRatio": null, "images": [] }
@@ -274,6 +293,10 @@
             "ko": {
               "title": "HRU-NFT",
               "text": "React, Node.js, Solidity로 구축된 Harran University용 NFT 마켓플레이스로, 사용자가 NFT를 생성, 구매 및 판매할 수 있습니다."
+            },
+            "tr": {
+              "title": "HRU-NFT",
+              "text": "Harran Üniversitesi için React, Node.js ve Solidity ile geliştirilen, kullanıcıların NFT oluşturup alıp satabildiği bir NFT pazar yeri."
             }
           }
         },
@@ -297,19 +320,93 @@
           "locales": {
             "en": {
               "title": "MalwarePy",
-              "text": "A Python-based malware program enabling remote file transfer and command execution for security research."
+              "text": "A Python cybersecurity lab project that uses socket programming to study client-server communication, remote command execution and file transfer in a controlled test environment."
             },
             "es": {
               "title": "MalwarePy",
-              "text": "Un programa de malware en Python que permite transferencia de archivos y ejecución de comandos remotos para investigación de seguridad."
+              "text": "Un proyecto de laboratorio de ciberseguridad en Python que usa programación de sockets para estudiar la comunicación cliente-servidor, la ejecución remota de comandos y la transferencia de archivos en un entorno de pruebas controlado."
             },
             "fr": {
               "title": "MalwarePy",
-              "text": "Un programme malveillant en Python permettant le transfert de fichiers et l'exécution de commandes à distance pour la recherche en sécurité."
+              "text": "Un projet de laboratoire de cybersécurité en Python qui utilise la programmation de sockets pour étudier la communication client-serveur, l'exécution de commandes à distance et le transfert de fichiers dans un environnement de test contrôlé."
             },
             "ko": {
               "title": "MalwarePy",
-              "text": "보안 연구를 위해 원격 파일 전송 및 명령 실행을 가능하게 하는 Python 기반 맬웨어 프로그램입니다."
+              "text": "소켓 프로그래밍을 사용해 통제된 테스트 환경에서 클라이언트-서버 통신, 원격 명령 실행, 파일 전송을 연구하는 Python 사이버 보안 실습 프로젝트입니다."
+            },
+            "tr": {
+              "title": "MalwarePy",
+              "text": "Kontrollü bir test ortamında istemci-sunucu iletişimini, uzaktan komut çalıştırmayı ve dosya aktarımını incelemek için soket programlaması kullanan bir Python siber güvenlik laboratuvar projesi."
+            }
+          }
+        },
+        {
+          "categoryId": "apps",
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-car",
+            "faColors": { "bg": null, "fill": null }
+          },
+          "links": [],
+          "media": {
+            "youtubeVideo": "",
+            "screenshots": { "aspectRatio": null, "images": [] }
+          },
+          "locales": {
+            "en": {
+              "title": "Ride-Hailing App",
+              "text": "The backend of an Uber-like rider app, built with NestJS and Kafka for event-driven communication between services, with PostgreSQL as the main database and Redis for caching."
+            },
+            "es": {
+              "title": "App de Transporte",
+              "text": "El backend de una aplicación de transporte tipo Uber, creado con NestJS y Kafka para la comunicación basada en eventos entre servicios, con PostgreSQL como base de datos principal y Redis para la caché."
+            },
+            "fr": {
+              "title": "Application de VTC",
+              "text": "Le backend d'une application de VTC de type Uber, construit avec NestJS et Kafka pour une communication événementielle entre services, avec PostgreSQL comme base de données principale et Redis pour le cache."
+            },
+            "ko": {
+              "title": "승차 호출 앱",
+              "text": "NestJS와 Kafka로 서비스 간 이벤트 기반 통신을 구현한 Uber 스타일 승차 호출 앱의 백엔드입니다. 주 데이터베이스로 PostgreSQL, 캐싱에 Redis를 사용합니다."
+            },
+            "tr": {
+              "title": "Araç Çağırma Uygulaması",
+              "text": "Uber benzeri bir yolcu uygulamasının backend’i: servisler arası olay tabanlı iletişim için NestJS ve Kafka, ana veritabanı olarak PostgreSQL, önbellek için Redis."
+            }
+          }
+        },
+        {
+          "categoryId": "apps",
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-box-archive",
+            "faColors": { "bg": null, "fill": null }
+          },
+          "links": [],
+          "media": {
+            "youtubeVideo": "",
+            "screenshots": { "aspectRatio": null, "images": [] }
+          },
+          "locales": {
+            "en": {
+              "title": "Report Archiving System",
+              "text": "A Node.js system that collects and stores reports from every department of a company in one central database, with multi-level authorization (user, admin, superadmin)."
+            },
+            "es": {
+              "title": "Sistema de Archivo de Informes",
+              "text": "Un sistema en Node.js que recopila y almacena los informes de todos los departamentos de una empresa en una base de datos central, con autorización en varios niveles (usuario, administrador, superadministrador)."
+            },
+            "fr": {
+              "title": "Système d'Archivage de Rapports",
+              "text": "Un système Node.js qui collecte et stocke les rapports de tous les services d'une entreprise dans une base de données centrale, avec une autorisation à plusieurs niveaux (utilisateur, administrateur, super-administrateur)."
+            },
+            "ko": {
+              "title": "보고서 보관 시스템",
+              "text": "회사 모든 부서의 보고서를 하나의 중앙 데이터베이스에 수집·저장하는 Node.js 시스템으로, 다단계 권한(사용자, 관리자, 최고 관리자)을 지원합니다."
+            },
+            "tr": {
+              "title": "Rapor Arşivleme Sistemi",
+              "text": "Bir şirketin tüm departmanlarından gelen raporları tek bir merkezi veritabanında toplayan, çok kademeli yetkilendirmeli (kullanıcı, yönetici, süper yönetici) bir Node.js sistemi."
             }
           }
         }

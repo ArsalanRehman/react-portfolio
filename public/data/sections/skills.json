@@ -19,6 +19,11 @@
       "title": "스킬",
       "title_long_prefix": "이것은 내",
       "title_long": "**스킬**입니다"
+    },
+    "tr": {
+      "title": "Yetenekler",
+      "title_long_prefix": "Keşfedin",
+      "title_long": "**Yeteneklerim**"
     }
   },
   "articles": [
@@ -30,7 +35,8 @@
         "en": { "title": "Capabilities" },
         "es": { "title": "Habilidades" },
         "fr": { "title": "Capacités" },
-        "ko": { "title": "역량" }
+        "ko": { "title": "역량" },
+        "tr": { "title": "Neler Yapabilirim" }
       },
       "items": [
         {
@@ -42,7 +48,7 @@
           "locales": {
             "en": {
               "title": "**Website** design",
-              "text": "I can bring your best ideas into life!"
+              "text": "I can bring your best ideas to life!"
             },
             "es": {
               "title": "Diseño de **sitios web**",
@@ -55,6 +61,10 @@
             "ko": {
               "title": "**웹사이트** 디자인",
               "text": "당신의 최고의 아이디어를 실현시킬 수 있습니다!"
+            },
+            "tr": {
+              "title": "**Web sitesi** tasarımı",
+              "text": "En iyi fikirlerinizi hayata geçirebilirim!"
             }
           }
         },
@@ -80,6 +90,10 @@
             "ko": {
               "title": "**데이터베이스** 관리",
               "text": "데이터를 효과적으로 처리할 수 있습니다!"
+            },
+            "tr": {
+              "title": "**Veritabanı** yönetimi",
+              "text": "Verilerinizi etkin şekilde yönetebilirim!"
             }
           }
         },
@@ -105,6 +119,10 @@
             "ko": {
               "title": "REST **API**",
               "text": "API 서비스를 구축할 수 있습니다!"
+            },
+            "tr": {
+              "title": "REST **API’ler**",
+              "text": "API servisleri geliştirebilirim!"
             }
           }
         },
@@ -130,6 +148,10 @@
             "ko": {
               "title": "정보 **보안**",
               "text": "보안은 제 전문 분야입니다!"
+            },
+            "tr": {
+              "title": "Bilgi **Güvenliği**",
+              "text": "Güvenlik benim işim!"
             }
           }
         }
@@ -343,7 +365,8 @@
         "en": { "title": "Languages" },
         "es": { "title": "Idiomas" },
         "fr": { "title": "Langues" },
-        "ko": { "title": "언어" }
+        "ko": { "title": "언어" },
+        "tr": { "title": "Diller" }
       },
       "items": [
         {
@@ -357,23 +380,28 @@
           "locales": {
             "en": {
               "title": "English",
-              "info": "Native speaker with excellent communication and writing skills.",
-              "tags": ["Native"]
+              "info": "Advanced proficiency in reading, writing, and speaking.",
+              "tags": ["Advanced"]
             },
             "es": {
               "title": "Inglés",
-              "info": "Hablante nativo con excelentes habilidades de comunicación y escritura.",
-              "tags": ["Nativo"]
+              "info": "Competencia avanzada en lectura, escritura y habla.",
+              "tags": ["Avanzado"]
             },
             "fr": {
               "title": "Anglais",
-              "info": "Locuteur natif avec d'excellentes compétences en communication et en rédaction.",
-              "tags": ["Natif"]
+              "info": "Maîtrise avancée de la lecture, de l'écriture et de l'oral.",
+              "tags": ["Avancé"]
             },
             "ko": {
               "title": "영어",
-              "info": "모국어 수준의 의사소통 및 글쓰기 능력을 보유.",
-              "tags": ["모국어"]
+              "info": "읽기, 쓰기 및 말하기에서 고급 수준.",
+              "tags": ["고급"]
+            },
+            "tr": {
+              "title": "İngilizce",
+              "info": "Okuma, yazma ve konuşmada ileri düzey.",
+              "tags": ["İleri"]
             }
           }
         },
@@ -405,6 +433,11 @@
               "title": "우르두어",
               "info": "모국어 수준.",
               "tags": ["모국어"]
+            },
+            "tr": {
+              "title": "Urduca",
+              "info": "Ana dilim.",
+              "tags": ["Ana dil"]
             }
           }
         },
@@ -419,7 +452,7 @@
           "locales": {
             "en": {
               "title": "Hindi",
-              "info": "Fluent speaker .",
+              "info": "Fluent speaker.",
               "tags": ["Fluent"]
             },
             "es": {
@@ -436,6 +469,11 @@
               "title": "힌디어",
               "info": "유창한 구사 및 작문 능력.",
               "tags": ["유창"]
+            },
+            "tr": {
+              "title": "Hintçe",
+              "info": "Akıcı konuşuyorum.",
+              "tags": ["Akıcı"]
             }
           }
         },
@@ -467,6 +505,11 @@
               "title": "터키어",
               "info": "읽기, 쓰기 및 말하기에서 고급 수준.",
               "tags": ["고급"]
+            },
+            "tr": {
+              "title": "Türkçe",
+              "info": "Okuma, yazma ve konuşmada ileri düzey.",
+              "tags": ["İleri"]
             }
           }
         }

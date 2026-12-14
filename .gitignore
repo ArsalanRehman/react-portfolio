@@ -21,3 +21,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Build output (Cloudflare builds its own copy) and Wrangler state
+dist
+.wrangler
+.dev.vars*

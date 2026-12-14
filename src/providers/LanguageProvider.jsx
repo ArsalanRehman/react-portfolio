@@ -32,6 +32,12 @@ export const LanguageProvider = ({children}) => {
         setSelectedLanguage(detectedLanguage)
     }, [])
 
+    /** Declare the page language, so the browser applies its rules (Turkish İ/I in capitals, screen readers). **/
+    useEffect(() => {
+        if(selectedLanguageId)
+            document.documentElement.lang = selectedLanguageId
+    }, [selectedLanguageId])
+
     const setSelectedLanguage = (language) => {
         if(language) {
             setSelectedLanguageId(language.id)
